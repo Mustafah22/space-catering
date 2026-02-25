@@ -57,10 +57,11 @@ h4, h5, h6, .h4, .h5, .h6 {
 /*** Button Start ***/
 .btn.btn-primary {
     border: 0;
+	color: #0B4439;
 }
 
 .btn.btn-primary:hover {
-    background: var(--bs-dark) !important;
+    background: #0B4439 !important; /* var(--bs-dark) !important; */
     color: var(--bs-primary) !important;
 }
 
@@ -246,6 +247,29 @@ h4, h5, h6, .h4, .h5, .h6 {
 
 .service-item .service-content-icon a.btn-primary {
     transition: 1s !important;
+}
+
+/* Services premium cards */
+.service-card{
+  background: #fff;
+  border-radius: 18px;
+  padding: 22px;
+  border: 1px solid rgba(0,0,0,.06);
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.service-card:hover{
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(0,0,0,.08);
+}
+
+.service-card-icon{
+  width: 64px; height: 64px;
+  border-radius: 18px;
+  display: grid; place-items: center;
+  background: rgba(212,167,98,.18);
+  color: #0B4439;
+  font-size: 24px;
 }
 /*** Services End ***/
 
@@ -535,6 +559,25 @@ h4, h5, h6, .h4, .h5, .h6 {
     box-shadow: 0 0 45px rgba(0, 0, 0, .08);
 }
 
+.form-select {
+background-position: left .75rem center;
+}
+/* Contact note box */
+.contact-note{
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  background: rgba(212,167,98,.10);
+  border: 1px solid rgba(212,167,98,.25);
+  border-radius: 18px;
+  padding: 14px 16px;
+}
+
+.contact-note i{
+  font-size: 24px;
+  color: #0B4439;
+}
+
 /*** Contact End ***/
 
 
@@ -544,6 +587,235 @@ h4, h5, h6, .h4, .h5, .h6 {
 }
 /*** Footer End ***/
 
+
+
+/*** ABOUT Page ***/
+/* Premium About styling */
+/* Premium About styling */
+.about-pill{
+  /* background: rgba(13,110,253,.06); */
+  border: 1px solid rgba(184,146,86,.16);
+  border-radius: 999px;
+  padding: 10px 14px;
+  font-weight: 600;
+}
+
+.about-card{
+  background: #fff;
+  border-radius: 18px;
+  padding: 22px;
+  border: 1px solid rgba(0,0,0,.06);
+  box-shadow: 0 12px 28px rgba(0,0,0,.04);
+}
+
+.about-icon{
+  width: 46px; height: 46px;
+  border-radius: 14px;
+  display: grid; place-items: center;
+  background: rgba(184,146,86,.10);
+  color: var(--bs-primary);
+}
+
+.about-list{
+  padding-right: 18px;
+  margin: 0;
+  line-height: 1.9;
+}
+
+.value-card, .step-card{
+  background: #fff;
+  border-radius: 18px;
+  padding: 22px;
+  border: 1px solid rgba(0,0,0,.06);
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.value-card:hover, .step-card:hover{
+  transform: translateY(-5px);
+  box-shadow: 0 18px 40px rgba(0,0,0,.08);
+}
+
+.value-icon{
+  width: 54px; height: 54px;
+  border-radius: 18px;
+  display: grid; place-items: center;
+  background: rgba(184,146,86,.10);
+  color: var(--bs-primary);
+  font-size: 22px;
+}
+.fas{
+	
+}
+
+.step-num{
+  width: 42px; height: 42px;
+  border-radius: 14px;
+  display: grid; place-items: center;
+  background: var(--bs-primary);
+  color: #fff;
+  font-weight: 800;
+}
+
+.cta-box{
+  /* background: rgba(13,110,253,.06); */
+  border: 1px solid rgba(184,146,86);
+  border-radius: 22px;
+  padding: 26px;
+}
+
+/* Footer icons consistent */
+.footer-icon .btn{
+  background: rgba(212,167,98,.18); /* soft gold */
+  border: 1px solid rgba(212,167,98,.35);
+}
+
+.footer-icon .btn i{
+  color: #0B4439; /* brand green */
+}
+
+.footer-icon .btn:hover{
+  background: #0B4439;
+  border-color: #0B4439;
+  box-shadow: 0 12px 26px rgba(11,68,57,.22);
+}
+
+.footer-icon .btn:hover i{
+  color: #B89256 !important;
+}
+
+/* WhatsApp Floating Button */
+.whatsapp-float{
+  position: fixed;
+  bottom: 24px;
+  left: 24px;                 /* RTL-friendly (left side) */
+  z-index: 9999;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+
+  background: #0B4439;
+  color: #B89256;
+  padding: 12px 16px;
+  border-radius: 999px;
+
+  box-shadow: 0 16px 35px rgba(0,0,0,.18);
+  text-decoration: none;
+
+  transition: transform .2s ease, box-shadow .2s ease, filter .2s ease;
+}
+
+.whatsapp-float i{
+  font-size: 22px;
+  line-height: 1;
+}
+
+.whatsapp-float:hover{
+  transform: translateY(-3px);
+  box-shadow: 0 20px 45px rgba(0,0,0,.22);
+  filter: brightness(1.02);
+  color: #fff;
+}
+
+.whatsapp-text{
+  font-weight: 700;
+  letter-spacing: .2px;
+}
+
+/* On the RIGHT for LTR pages */
+/* html[dir="ltr"] .whatsapp-float{
+  left: auto;
+  right: 24px;
+} */
+
+/* Avoid overlap with back-to-top if it sits bottom-left */
+html[dir="rtl"] .back-to-top{
+  left: auto;
+  right: 30px;
+}
+
+/* RTL Breadcrumb Fix */
+.breadcrumb{
+  direction: rtl;
+}
+
+.breadcrumb-item + .breadcrumb-item::before{
+  float: none;                 /* prevents divider from floating wrong */
+  padding: 0 .5rem;
+  color: #999;
+}
+
+/* optional: nicer divider */
+.breadcrumb{
+  --bs-breadcrumb-divider: "›";
+}
+.breadcrumb a{
+  color: rgba(0,0,0,.55);
+}
+
+.breadcrumb .active{
+  text-decoration: none;
+  color: var(--bs-primary);
+  font-weight: 600;
+}
+
+/*** End ABOUT ***/
+
+/*** Event Page ***/
+/* Gallery Premium */
+.gallery-card{
+  position: relative;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid rgba(0,0,0,.06);
+  box-shadow: 0 12px 28px rgba(0,0,0,.04);
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.gallery-card img{
+  width: 100%;
+  height: 270px;
+  object-fit: cover;
+  transition: transform .35s ease;
+}
+
+.gallery-card:hover{
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(0,0,0,.08);
+}
+
+.gallery-card:hover img{
+  transform: scale(1.05);
+}
+
+.gallery-overlay{
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 18px;
+  background: linear-gradient(transparent, rgba(0,0,0,.55));
+  color: #fff;
+  opacity: 0;
+  transition: opacity .25s ease;
+}
+
+.gallery-card:hover .gallery-overlay{
+  opacity: 1;
+}
+
+.gallery-overlay span{
+  font-size: 0.95rem;
+  opacity: .9;
+}
+
+/* Filters */
+.gallery-filters .btn.active{
+  background: #0B4439 !important;
+  border-color: #0B4439 !important;
+  color: #fff !important;
+}
+/*** End Event ***/
 
 
 
